@@ -1,0 +1,5 @@
+[project]
+name = "ai-reliability-engineering"
+version = "0.1.0"
+description = "Reliability engineering patterns for AI systems: retries, circuit breakers, fallback, poison queues, runbooks, and postmortems."
+requires-python = ">=3.10"
